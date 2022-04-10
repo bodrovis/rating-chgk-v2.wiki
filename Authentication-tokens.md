@@ -1,6 +1,6 @@
 Use this endpoint to generate a JWT token. Please note that:
 
-1. This token is required only if you are going to create, update, or delete resources via the API. JWT token is not needed to read data.
+1. This token is required only if you are going to create, update, or delete resources via the API. **JWT token is not needed to read data**.
 2. You must have an account at [rating.chgk.info](https://rating.chgk.info) to generate a JWT token.
 
 ## Generating JWT token

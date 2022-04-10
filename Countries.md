@@ -1,6 +1,6 @@
 Countries endpoint, supports pagination.
 
-## Fetching countries
+## Fetch countries
 
 Providing pagination data or search params is optional:
 

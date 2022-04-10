@@ -8,3 +8,4 @@ General info:
 Endpoints:
 
 * [[Authentication tokens]]
+* [[Countries]]

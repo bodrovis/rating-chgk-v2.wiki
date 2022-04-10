@@ -9,3 +9,4 @@ Endpoints:
 
 * [[Authentication tokens]]
 * [[Countries]]
+* [[Players]]

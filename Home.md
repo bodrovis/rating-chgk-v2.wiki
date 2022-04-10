@@ -11,3 +11,4 @@ Endpoints:
 * [[Countries]]
 * [[Players]]
 * [[Regions]]
+* [[Releases]]

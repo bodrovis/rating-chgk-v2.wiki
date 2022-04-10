@@ -5,7 +5,8 @@ Countries endpoint, supports pagination.
 Providing pagination data or search params is optional:
 
 ```ruby
-client.countries itemsPerPage: 2, name: 'Бе'
+countries = client.countries itemsPerPage: 2, name: 'Бе'
+countries.first.name # => "Беларусь'
 ```
 
 ## Fetch a single country
@@ -13,13 +14,15 @@ client.countries itemsPerPage: 2, name: 'Бе'
 Provide country ID:
 
 ```ruby
-client.country 20
+country = client.country 20
+country.name # => Нидерланды
 ```
 
 ## Create country
 
 ```ruby
-client.create_country name: 'Тестовая страна'
+country = client.create_country name: 'Тестовая страна'
+country.name # => 'Тестовая страна'
 ```
 
 ## Update country
@@ -27,7 +30,8 @@ client.create_country name: 'Тестовая страна'
 Provide country ID and its data:
 
 ```ruby
-client.update_country 20, name: 'Лирия'
+country = client.update_country 20, name: 'Лирия'
+country.name # => 'Лирия'
 ```
 
 Alternatively:

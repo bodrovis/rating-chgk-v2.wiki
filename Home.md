@@ -16,3 +16,4 @@ Endpoints:
 * [[Teams]]
 * [[Tournament flags]]
 * [[Tournament synch appeals]]
+* [[Tournament synch controversials]]

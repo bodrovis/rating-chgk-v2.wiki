@@ -15,3 +15,4 @@ Endpoints:
 * [[Seasons]]
 * [[Teams]]
 * [[Tournament flags]]
+* [[Tournament synch appeals]]

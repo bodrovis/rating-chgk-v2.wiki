@@ -18,3 +18,4 @@ Endpoints:
 * [[Tournament synch appeals]]
 * [[Tournament synch controversials]]
 * [[Tournament synch requests]]
+* [[Tournament types]]

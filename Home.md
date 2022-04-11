@@ -13,3 +13,4 @@ Endpoints:
 * [[Regions]]
 * [[Releases]]
 * [[Seasons]]
+* [[Teams]]

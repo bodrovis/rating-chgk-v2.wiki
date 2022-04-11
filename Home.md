@@ -20,3 +20,4 @@ Endpoints:
 * [[Tournament synch requests]]
 * [[Tournament types]]
 * [[Tournaments]]
+* [[Towns]]

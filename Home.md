@@ -14,3 +14,4 @@ Endpoints:
 * [[Releases]]
 * [[Seasons]]
 * [[Teams]]
+* [[Tournament flags]]

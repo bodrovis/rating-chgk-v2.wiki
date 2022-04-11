@@ -21,3 +21,4 @@ Endpoints:
 * [[Tournament types]]
 * [[Tournaments]]
 * [[Towns]]
+* [[Venue types]]

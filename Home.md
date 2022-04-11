@@ -12,3 +12,4 @@ Endpoints:
 * [[Players]]
 * [[Regions]]
 * [[Releases]]
+* [[Seasons]]

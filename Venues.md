@@ -50,3 +50,10 @@ Alternatively:
 venue = client.venue 3601
 venue.destroy
 ```
+
+## Venue requests
+
+```ruby
+venue = client.venue 3601
+requests = venue.requests
+```

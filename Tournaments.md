@@ -62,3 +62,30 @@ tour = client.tournament 7798
 results = tour.results includeTeamMembers: 1, includeMasksAndControversials: 1, includeTeamFlags: 1, includeRatingB: 1, town: 202
 results.first.position # => 1
 ```
+
+## Create tournament result
+
+```ruby
+result = client.create_tournament_result 1, team: "123", position: 2
+result.position # => 2
+```
+
+Alternatively:
+
+```ruby
+tournament= client.tournament 7798
+tournament.create_result team: "123", position: 2
+```
+
+## Update tournament result
+
+```ruby
+result = client.update_tournament_result 1, team: "123", position: 3
+result.position # => 2
+```
+
+## Delete tournament result
+
+```ruby
+client.delete_tournament_result(1)
+```

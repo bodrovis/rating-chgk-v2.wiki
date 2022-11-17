@@ -18,6 +18,33 @@ player = client.player 111
 player.name # => "Александр"
 ```
 
+## Update a player
+
+```ruby
+player = client.update_player 0, surname: 'Акваменов'
+player.surname # => 'Акваменов'
+```
+
+Alternatively:
+
+```ruby
+player = client.player 0
+player.update surname: 'Акваменов'
+```
+
+## Delete a player
+
+```ruby
+client.delete_player(1)
+```
+
+Alternatively:
+
+```ruby
+player = client.player 0
+player.destroy
+```
+
 ## Fetch player tournaments
 
 Provide player ID and optional pagination data:

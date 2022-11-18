@@ -47,3 +47,36 @@ team = client.team 2
 tournaments = team.tournaments pagination: true
 tournaments[2].idtournament # => 8
 ```
+
+## Create team
+
+```ruby
+team = client.create_team name: 'Команда А'
+team.name # => 'Команда А'
+```
+
+## Update team
+
+```ruby
+client.update_team 1, name: 'Команда 1'
+```
+
+Alternatively:
+
+```ruby
+team = client.team 2
+team.update name: 'Команда 1'
+```
+
+## Delete team
+
+```ruby
+client.delete_team 1
+```
+
+Alternatively:
+
+```ruby
+team = client.team 2
+team.destroy
+```

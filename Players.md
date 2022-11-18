@@ -18,6 +18,13 @@ player = client.player 111
 player.name # => "Александр"
 ```
 
+## Create a player
+
+```ruby
+player = client.create_player name: 'Геральт'
+player.name # => "Геральт"
+```
+
 ## Update a player
 
 ```ruby
